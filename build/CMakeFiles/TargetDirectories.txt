@@ -1,0 +1,3 @@
+/home/vboxuser/cpp-test/build/CMakeFiles/mylru.dir
+/home/vboxuser/cpp-test/build/CMakeFiles/edit_cache.dir
+/home/vboxuser/cpp-test/build/CMakeFiles/rebuild_cache.dir
